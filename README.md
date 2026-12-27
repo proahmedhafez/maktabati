@@ -6,7 +6,7 @@ An Arabic-first book reader and e-library for Android and Windows, from one Kotl
 
 ## لقطات · Screenshots
 
-![شاشة الترحيب](screenshots/01-welcome.png)
+<p align="center"><img src="screenshots/01-welcome.png" width="320" alt="شاشة الترحيب"></p>
 
 *شاشة الترحيب — الصورة من تشغيل التطبيق نفسه على لينكس (نفس الـjars)، مش من نسخة ويندوز.*
 
