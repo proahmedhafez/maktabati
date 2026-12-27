@@ -4,6 +4,14 @@
 
 An Arabic-first book reader and e-library for Android and Windows, from one Kotlin / Compose Multiplatform codebase. Read the books already on your device, browse and download from an open online library, and pick up exactly where you stopped.
 
+## تحميل · Download
+
+**[مكتبتي — Maktabati v1.0.0 (ويندوز 64-بت)](https://github.com/proahmedhafez/maktabati/releases/tag/v1.0.0)** — `maktabati-1.0.0-m1-windows-x64.zip`
+
+فك الضغط، وبعدين شغّل `Maktabati.bat` من جوه مجلد `Maktabati`. جواه بيئة Java كاملة، مش محتاج تسطّب Java.
+
+Unzip and run `Maktabati.bat` inside the `Maktabati` folder; a Java runtime is bundled.
+
 ## المزايا · Features
 
 **مكتبتك المحلية · Your local library**
