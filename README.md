@@ -14,6 +14,23 @@ An Arabic-first book reader and e-library for Android and Windows, from one Kotl
 
 ## تحميل · Download
 
+**[مكتبتي — Maktabati v1.0.0 (ويندوز 64-بت)](https://github.com/proahmedhafez/maktabati/releases/tag/v1.0.0)**
+
+- `Maktabati-Setup-1.0.0-m1.exe` — المثبت: شغّله وسطّب (109,219,763 بايت).
+- `maktabati-1.0.0-m1-windows-x64.zip` — نسخة محمولة: فك الضغط وشغّل `Maktabati.bat` من جوه مجلد `Maktabati` (116,136,819 بايت). جواها بيئة Java كاملة.
+
+Installer or portable zip, Windows 64-bit. The portable zip bundles a Java runtime.
+
+## لقطات · Screenshots
+
+<p align="center"><img src="screenshots/01-welcome.png" width="320" alt="شاشة الترحيب"></p>
+
+*شاشة الترحيب — الصورة من تشغيل التطبيق نفسه على لينكس (نفس الـjars)، مش من نسخة ويندوز.*
+
+*Welcome screen — captured running the same jars on Linux, not from the Windows build.*
+
+## تحميل · Download
+
 **[مكتبتي — Maktabati v1.0.0 (ويندوز 64-بت)](https://github.com/proahmedhafez/maktabati/releases/tag/v1.0.0)** — `maktabati-1.0.0-m1-windows-x64.zip`
 
 فك الضغط، وبعدين شغّل `Maktabati.bat` من جوه مجلد `Maktabati`. جواه بيئة Java كاملة، مش محتاج تسطّب Java.
