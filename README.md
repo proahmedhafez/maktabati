@@ -4,14 +4,6 @@
 
 An Arabic-first book reader and e-library for Android and Windows, from one Kotlin / Compose Multiplatform codebase. Read the books already on your device, browse and download from an open online library, and pick up exactly where you stopped.
 
-## لقطات · Screenshots
-
-<p align="center"><img src="screenshots/01-welcome.png" width="320" alt="شاشة الترحيب"></p>
-
-*شاشة الترحيب — الصورة من تشغيل التطبيق نفسه على لينكس (نفس الـjars)، مش من نسخة ويندوز.*
-
-*Welcome screen — captured running the same jars on Linux, not from the Windows build.*
-
 ## تحميل · Download
 
 **[مكتبتي — Maktabati v1.0.1 (ويندوز 64-بت)](https://github.com/proahmedhafez/maktabati/releases/tag/v1.0.1)**
@@ -27,31 +19,6 @@ Windows 64-bit installer. 1.0.1 replaces 1.0.0, whose desktop UI was broken.
 *شاشة الترحيب — الصورة من تشغيل التطبيق نفسه على لينكس (نفس الـjars)، مش من نسخة ويندوز.*
 
 *Welcome screen — captured running the same jars on Linux, not from the Windows build.*
-
-## تحميل · Download
-
-**[مكتبتي — Maktabati v1.0.0 (ويندوز 64-بت)](https://github.com/proahmedhafez/maktabati/releases/tag/v1.0.0)**
-
-- `Maktabati-Setup-1.0.0-m1.exe` — المثبت: شغّله وسطّب (109,219,763 بايت).
-- `maktabati-1.0.0-m1-windows-x64.zip` — نسخة محمولة: فك الضغط وشغّل `Maktabati.bat` من جوه مجلد `Maktabati` (116,136,819 بايت). جواها بيئة Java كاملة.
-
-Installer or portable zip, Windows 64-bit. The portable zip bundles a Java runtime.
-
-## لقطات · Screenshots
-
-<p align="center"><img src="screenshots/01-welcome.png" width="320" alt="شاشة الترحيب"></p>
-
-*شاشة الترحيب — الصورة من تشغيل التطبيق نفسه على لينكس (نفس الـjars)، مش من نسخة ويندوز.*
-
-*Welcome screen — captured running the same jars on Linux, not from the Windows build.*
-
-## تحميل · Download
-
-**[مكتبتي — Maktabati v1.0.0 (ويندوز 64-بت)](https://github.com/proahmedhafez/maktabati/releases/tag/v1.0.0)** — `maktabati-1.0.0-m1-windows-x64.zip`
-
-فك الضغط، وبعدين شغّل `Maktabati.bat` من جوه مجلد `Maktabati`. جواه بيئة Java كاملة، مش محتاج تسطّب Java.
-
-Unzip and run `Maktabati.bat` inside the `Maktabati` folder; a Java runtime is bundled.
 
 ## المزايا · Features
 
