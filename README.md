@@ -46,10 +46,20 @@ Under development: the Android build is being tested and the Windows build is be
 
 ## التشغيل من المصدر · Build from source
 
+محتاج JDK 17+ و Gradle 8 (المشروع مش فيه wrapper، فبنستخدم `gradle` مباشرة).
+
 ```bash
-./gradlew :composeApp:assembleDebug        # أندرويد
-./gradlew :composeApp:packageDistributionForCurrentOS   # ويندوز
+gradle :composeApp:assembleDebug                      # أندرويد (APK)
+gradle :composeApp:packageDistributionForCurrentOS    # ويندوز
 ```
+
+## البنية · Structure
+
+- `composeApp/src/commonMain/kotlin/com/hafez/maktabati/` — الواجهة والمنطق المشترك: `Splash.kt`، `ShelvesScreen.kt`، `ShelfScreen.kt`، `BookScreen.kt`، `AudioPlayerScreen.kt`، `MoreScreen.kt`، `SetupScreen.kt`، `Theme.kt`، `LibraryStore.kt`، `RemoteCover.kt`، `ShelfQueries.kt`، `Models.kt`، `Arabic.kt`، `Xml.kt`.
+- `composeApp/src/commonMain/composeResources/font/` — خطوط IBM Plex Sans Arabic و Amiri (مفتوحة المصدر).
+- `composeApp/src/androidMain/` — `MainActivity.kt`، `PdfAndroid.kt`، `AndroidPlatform.kt` والموارد.
+- `composeApp/src/desktopMain/` — `Main.kt`، `PdfDesktop.kt`، `DesktopPlatform.kt` (ويندوز).
+- `docs/online-shelf-api.md` — ملاحظات المكتبة الإلكترونية المفتوحة.
 
 ## الحقوق · Credits
 

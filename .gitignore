@@ -1,6 +1,7 @@
 # Gradle / Kotlin
-.gradle/
 build/
+.gradle/
+.kotlin/
 captures/
 .externalNativeBuild/
 .cxx/
@@ -12,7 +13,6 @@ local.properties
 # IDE
 .idea/
 *.iml
-.kotlin/
 
 # Secrets — never commit
 *.jks
